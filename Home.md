@@ -56,8 +56,12 @@ A repository of texts, media and organisations sharing the interests of the Isle
 
 ## Organisations
 
+### Education
+
++ [Techfugees](https://techfugees.com/) | A tech community response to the needs of refugees
+
 ### Politics
 
-[Debug Politics](https://www.debugpolitics.com/) | Debug Politics hosts events aimed at converting the tech community's frustration with politics into meaningful action. Let's use our talents as developers, designers, and technologists to find innovative ways to make a real difference.
++ [Debug Politics](https://www.debugpolitics.com/) | Debug Politics hosts events aimed at converting the tech community's frustration with politics into meaningful action. Let's use our talents as developers, designers, and technologists to find innovative ways to make a real difference.
 
 ## Conference content
