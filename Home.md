@@ -6,6 +6,8 @@ A repository of texts, media and organisations sharing the interests of the Isle
 
 ### Artificial Intelligence
 
++ [:globe_with_meridians: Should we be afraid of AI?](https://aeon.co/essays/true-ai-is-both-logically-possible-and-utterly-implausible) | Luciano Floridi | aeon | 9 May 2016
+
 + [:blue_book: Superintelligence : paths, dangers, strategies](http://www.worldcat.org/title/superintelligence-paths-dangers-strategies/oclc/945184787) | Nick Bostrom | OUP | 2016 ©2014
 
 ### Automation
@@ -14,7 +16,7 @@ A repository of texts, media and organisations sharing the interests of the Isle
 
 ### Inclusion
 
-+ [:globe_with_meridians: World Wide Web, Not Wealthy Western Web Part 1](https://www.smashingmagazine.com/2017/03/world-wide-web-not-wealthy-western-web-part-1/) and [Part 2](https://www.smashingmagazine.com/2017/03/world-wide-web-not-wealthy-western-web-part-2/) | Bruce Lawson | Smashing Magazine | 6 & 13 Mar 2017
++ [​:globe_with_meridians:​ World Wide Web, Not Wealthy Western Web Part 1](https://www.smashingmagazine.com/2017/03/world-wide-web-not-wealthy-western-web-part-1/) and [Part 2](https://www.smashingmagazine.com/2017/03/world-wide-web-not-wealthy-western-web-part-2/) | Bruce Lawson | Smashing Magazine | 6 & 13 Mar 2017
 
 ### Infosphere | Philosophy of information
 
@@ -55,6 +57,10 @@ A repository of texts, media and organisations sharing the interests of the Isle
 + [:globe_with_meridians: SXSW panel opens window into dangers of facial recognition software](https://www.theguardian.com/culture/2017/mar/11/sxsw-facial-recognition-biometrics-surveillance-panel?CMP=twt_gu) | Olivia Solon | The Guardian | 11 Mar 2017
 
 ## Organisations
+
+### Culture
+
++ [Ars Industrialis](http://arsindustrialis.org/) | Association internationale pour une politique industrielle des technologies de l’esprit
 
 ### Education
 
