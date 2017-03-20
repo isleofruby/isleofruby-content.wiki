@@ -32,6 +32,8 @@ A repository of texts, media and organisations sharing the interests of the Isle
 
 ### Inspiration
 
++ [​:globe_with_meridians:​ Ethics can’t be a side hustle](https://deardesignstudent.com/ethics-cant-be-a-side-hustle-b9e78c090aee#.d1v3tps2h) | Mike Monteiro
+
 + [​:globe_with_meridians:​ Step Outside Your UX Bubble](https://www.edenspiekermann.com/magazine/step-outside-your-ux-bubble/) | Bastian Boss | edenspiekermann_
 
 + [:globe_with_meridians: The bricks we lay](https://ethanmarcotte.com/wrote/the-bricks-we-lay/) | Ethan Marcotte | 9 Mar 2017
