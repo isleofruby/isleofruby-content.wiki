@@ -48,18 +48,30 @@
 
 ***
 
-Activities:
-Outing to the Board Games Café
-		Facilitator: John Castle
-Meditation (Mindful Tech)
-		Facilitator: Fanny Krebs 🦀
-Relaxed Run to the Water
-		Facilitator: Holger Frohloff
-Introduction to Coaching
-		Facilitator: Alex ?
-Agile Tai Chi
-		Facilitator: Damon Smith
-Mate Drinking Session 🍵
-		Facilitator: Guillermo
+## Activities
 
+### Outing to the Board Games Café - _John Castle_
 
+### Meditation (Mindful Tech) - _Fanny Krebs_ 🦀
+
+### Relaxed Run to the Water - _Holger Frohloff_
+
+### Introduction to Coaching - _Alex Whitton_
+
+### Agile Tai Chi - _Damon Smith_
+
+### Mate Drinking Session 🍵 - _Guillermo_
+
+***
+
+## Lightning Talks
+
+### _Ramón Huidobro_
+
+### _Jan Krutisch_
+
+### _Konstantin Haase_
+
+### _Justine Arreche_
+
+### _Paul Verbeek-Mast_
