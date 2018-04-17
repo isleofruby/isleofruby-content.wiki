@@ -41,6 +41,8 @@
 
 ## Running a Government Department on Ruby for over 12 Years - _Jeremy Evans_
 
+* [Slides](http://code.jeremyevans.net/presentations/isleofruby2018/index.html)
+
 ## You Shall Know a Word by the Company It Keeps - _Kate McCurdy_
 
 ## Talk TBD - _Nick Sutterer_
