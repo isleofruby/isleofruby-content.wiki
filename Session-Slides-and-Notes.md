@@ -7,6 +7,8 @@
 
 ## Co(p|d)ing with depression - _Sean Moran-Richards_
 
+- [Slides](https://github.com/flyinggrizzly/presentations/tree/master/cop-ding-with-depression)
+
 ## The ‘Reasonable Developer’ - _Paul Verbeek-Mast_
 
 * [Slides](https://isleofruby.slack.com/files/U9HHL2210/FA71A64GJ/the_reasonable_developer.pdf) (attendees only)
