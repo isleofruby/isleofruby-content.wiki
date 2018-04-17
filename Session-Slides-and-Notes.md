@@ -1,0 +1,65 @@
+
+## Draw a Crowd - _Brittany Martin_
+
+## What's Good? - _Joe Corcoran_
+
+## It's free. It's open. Period. - _Marie Kochsiek_
+
+## Co(p|d)ing with depression - _Sean Moran-Richards_
+
+## The ‘Reasonable Developer’ - _Paul Verbeek-Mast_
+
+* [Slides](https://isleofruby.slack.com/files/U9HHL2210/FA71A64GJ/the_reasonable_developer.pdf) (attendees only)
+
+## Authentication: How much do you care, how much do they? - _Rob Nichols_
+
+## The basic income experience - _Ariane Rutz_
+
+## When All the World Is Code - _Jesse Sanford_
+
+## What I learned from building a twitter Art Bot - _Nynne Just Christoffersen_
+
+* Code: [Rijks-bot repo](https://github.com/nynnejc/rijks-bot)
+
+## My Ruby is a Paintbrush. My Ruby is a Synth - _Jan Krutisch_
+
+## Anticipating the unforeseen consequences of dynamic user-centred websites - _Bharath Ganesh_
+
+## GDPR or: How I Learned to Stop Worrying and Love My Users - _Holger Frohloff_
+
+* [Slides](https://www.slideshare.net/5minpause/gdpr-or-how-i-stopped-worrying-and-love-my-users/5minpause/gdpr-or-how-i-stopped-worrying-and-love-my-users)
+
+## Ruby Prototyping for Impact Projects - _Naomi Freeman_
+
+## Measuring Chronic Pain Outcomes with Ruby and Twilio - _Nick Schwaderer_
+
+## Architecture and Large Rails Applications - _José Albornoz_
+
+## Mechanically Confident - _Adam Cuppy_
+
+## Keynote - Poetic Computation - _Joseph Wilk_
+
+## Running a Government Department on Ruby for over 12 Years - _Jeremy Evans_
+
+## You Shall Know a Word by the Company It Keeps - _Kate McCurdy_
+
+## Talk TBD - _Nick Sutterer_
+
+
+***
+
+Activities:
+Outing to the Board Games Café
+		Facilitator: John Castle
+Meditation (Mindful Tech)
+		Facilitator: Fanny Krebs 🦀
+Relaxed Run to the Water
+		Facilitator: Holger Frohloff
+Introduction to Coaching
+		Facilitator: Alex ?
+Agile Tai Chi
+		Facilitator: Damon Smith
+Mate Drinking Session 🍵
+		Facilitator: Guillermo
+
+
