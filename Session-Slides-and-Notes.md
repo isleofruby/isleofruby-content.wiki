@@ -49,7 +49,7 @@ Links:
 * Computational Knitwear - https://knityak.com/
 * Algorithmic Design - https://n-e-r-v-o-u-s.com
 * Pen Plotting / Anders Hoff - http://inconvergent.net/generative/
-* On Kawara is Still Alive - https://vimeo.com/117073763
+* On Kawara is Still Alive / Twitter bot - https://vimeo.com/117073763
 * Music for Machines / Joseph Wilk - https://twitter.com/Finger_smudger
 * Hacking the Body / Katie Sicchio - http://blog.sicchio.com/works/hacking-the-body/
 * Hacking Choreography 2.0 / Katie Sicchio - http://blog.sicchio.com/works/hacking-choreography-2-0/ 
@@ -59,7 +59,7 @@ Links:
 * Cooking Dumps is a CPU /  Taeyoon Choi - http://taeyoonchoi.com/
 * Handmade Computer / Taeyoon Choi, 2015 - https://vimeo.com/122206226
 * ImacMusic / Jonathan Reus - https://jonathanreus.com/portfolio/imac-music/
-* Naked on Pluto / Facebook privacy - https://fo.am
+* Naked on Pluto / Facebook privacy - https://fo.am/naked-on-pluto/
 * EyeWriter / TEMPTONE - http://www.eyewriter.org/
 * SonicPi - http://sonic-pi.net/
 * Unity3D - https://unity3d.com/
