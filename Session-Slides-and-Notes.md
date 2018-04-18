@@ -42,6 +42,7 @@
 ## Keynote - Poetic Computation - _Joseph Wilk_
 
 Links:
+* School for Poetic Computation / NYC - http://sfpc.io
 * code {poems} - http://code-poems.com/index.html
 * 10print - https://10print.org/
 * ShakespeareLang - http://shakespearelang.sourceforge.net/
