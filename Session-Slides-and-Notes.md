@@ -37,12 +37,14 @@
 
 ## Architecture and Large Rails Applications - _José Albornoz_
 
-- Tom Stuart's "Get Off the Tightrope" (RubyConf NOLA 2017) https://www.youtube.com/watch?v=TdBELZG0UMY
-- Andrew Hao's "Building beautiful systems with Phoenix contexts" (ElixirDaze 2018) https://www.youtube.com/watch?v=l3VgbSgo71E
-- Nick Sutterer's trailblazer gem https://github.com/trailblazer/trailblazer
+- Tom Stuart's "Get Off the Tightrope" (RubyConf NOLA 2017) 
+https://www.youtube.com/watch?v=TdBELZG0UMY
+- Andrew Hao's "Building beautiful systems with Phoenix contexts" (ElixirDaze 2018)
+https://www.youtube.com/watch?v=l3VgbSgo71E
+- Nick Sutterer's trailblazer gem  https://github.com/trailblazer/trailblazer
 - https://blog.madewithlove.be/post/introduction-to-domain-driven-design/
 - https://www.martinfowler.com/articles/microservices.html
-- Soundcloud: dealing with the monolith https://developers.soundcloud.com/blog/building-products-at-soundcloud-part-1-dealing-with-the-monolith
+- Soundcloud: dealing with the monolith  https://developers.soundcloud.com/blog/building-products-at-soundcloud-part-1-dealing-with-the-monolith
 
 ## Mechanically Confident - _Adam Cuppy_
 
