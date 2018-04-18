@@ -61,6 +61,8 @@ Links:
 * ImacMusic / Jonathan Reus - https://jonathanreus.com/portfolio/imac-music/
 * Naked on Pluto / Facebook privacy - https://fo.am
 * EyeWriter / TEMPTONE - http://www.eyewriter.org/
+* SonicPi - http://sonic-pi.net/
+* Unity3D - https://unity3d.com/
 * Performance / Repl Electric / Joseph Wilk - http://www.repl-electric.com
 
 
