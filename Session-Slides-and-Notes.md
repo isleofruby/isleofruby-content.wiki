@@ -41,6 +41,8 @@
 
 ## Keynote - Poetic Computation - _Joseph Wilk_
 
+[Slides](https://isleofruby.slack.com/files/U9LEFJQG5/FA6CMMQRE/poeticcomputation.pdf)
+
 Links:
 * School for Poetic Computation / NYC - http://sfpc.io
 * code {poems} - http://code-poems.com/index.html
