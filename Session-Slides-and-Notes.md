@@ -1,6 +1,10 @@
 
 ## Draw a Crowd - _Brittany Martin_
 
+* _Slides upcoming_
+* Repo: [Contextual Camouflage](https://github.com/ContextualCamouflage/contextual-camouflage)
+* Installation launch on [Instagram](https://www.instagram.com/p/BhpENBegIf6/?taken-by=wonderwomaninthemaking)
+
 ## What's Good? - _Joe Corcoran_
 
 _Slides upcoming_
