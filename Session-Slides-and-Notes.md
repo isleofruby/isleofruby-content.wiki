@@ -3,6 +3,17 @@
 
 ## What's Good? - _Joe Corcoran_
 
+_Slides upcoming_
+
+* **Interview with Jacob Thornton** (“the complete and total homogenization of the web”) – https://www.theframeworkproject.com/interviews/jacob-thornton
+* **In Defence of Serendipity** by Sebastian Olma – https://repeaterbooks.com/product/in-defence-of-serendipity/
+* **¡Nae Pasaran!** trailer (film about Rolls-Royce workers and Chile; contact the producers to encourage them to screen it near you!) – https://vimeo.com/182246588
+* **Made in Dagenham** (film about the first of the two Ford women’s strikes from this talk) – https://www.imdb.com/title/tt1371155/
+* **The Story of the Lucas Aerospace Shop Stewards Alternative Corporate Plan** – a documentary from the Open University – https://www.youtube.com/watch?v=0pgQqfpub-c
+* **The Lucas Plan (50 page summary version)** as PDF – https://www.dropbox.com/s/o2sqxvhams2ywup/Lucas-Plan-53pp-alternative%20corporate%20plan.pdf?dl=0
+* **The Lucas Plan: A New Trade Unionism in the Making?** by Hilary Wainwright & Dave Elliott (back in print! also on the same page you’ll find some writing from Mike Cooley, the design engineer who led the Lucas Combine) – https://www.spokesmanbooks.com/acatalog/The_Lucas_Plan.html
+* **A Non-Euclidean View of California as a Cold Place to Be** by Ursula K. Le Guin – https://theanarchistlibrary.org/library/ursula-k-le-guin-a-non-euclidean-view-of-california-as-a-cold-place-to-be
+
 ## It's free. It's open. Period. - _Marie Kochsiek_
 
 ## Co(p|d)ing with depression - _Sean Moran-Richards_
