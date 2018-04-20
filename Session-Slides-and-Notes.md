@@ -35,6 +35,8 @@
 
 ## Measuring Chronic Pain Outcomes with Ruby and Twilio - _Nick Schwaderer_
 
+* [Unofficial Video](https://www.youtube.com/watch?v=Qf0S29bJbPg)
+
 ## Architecture and Large Rails Applications - _José Albornoz_
 
 - Tom Stuart's "Get Off the Tightrope" (RubyConf NOLA 2017) 
