@@ -7,8 +7,7 @@
 
 ## What's Good? - _Joe Corcoran_
 
-**[Slides/text](https://corcoran.online/2018/05/16/whats-good/)**
-
+* **[Slides/text](https://corcoran.online/2018/05/16/whats-good/)**
 * **Interview with Jacob Thornton** (“the complete and total homogenization of the web”) – https://www.theframeworkproject.com/interviews/jacob-thornton
 * **In Defence of Serendipity** by Sebastian Olma – https://repeaterbooks.com/product/in-defence-of-serendipity/
 * **¡Nae Pasaran!** trailer (film about Rolls-Royce workers and Chile; contact the producers to encourage them to screen it near you!) – https://vimeo.com/182246588
